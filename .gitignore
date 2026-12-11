@@ -1,0 +1,21 @@
+# Secrets
+.env
+**/.env
+
+# Python virtual environment & cache
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+
+# Node modules & build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Local vector database & uploaded PDFs
+notes_db/
+**/notes_db/
+docs/
+**/docs/
