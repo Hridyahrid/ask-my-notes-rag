@@ -11,6 +11,8 @@ load_dotenv()  # read the .env file
 ai = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 app = FastAPI()
+from voice import router as voice_router
+app.include_router(voice_router)
 
 # Allow our React page to talk to this backend
 app.add_middleware(

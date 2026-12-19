@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Voice from "./Voice";
 
 const API = "http://localhost:8000";
 
@@ -113,6 +114,8 @@ function App() {
           Ask
         </button>
       </div>
+
+      <Voice />
     </div>
   );
 }
